@@ -1,0 +1,72 @@
+/* ============================================================
+   StudentHub — Responsive Rules
+   ============================================================ */
+
+/* ---------- Tablet ---------- */
+@media (max-width: 1024px) {
+  .app-shell { grid-template-columns: var(--sidebar-w-collapsed) 1fr; }
+  .sidebar-brand .brand-name,
+  .sidebar-link span:not(.badge-dot),
+  .sidebar-section-label { display: none; }
+  .sidebar-link { justify-content: center; }
+  .sidebar-toggle { display: none; }
+  .page-content { padding: 24px 24px 56px; }
+  .topbar { padding: 0 24px; }
+  .topbar-search { max-width: 280px; }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 720px) {
+  .app-shell { grid-template-columns: 1fr; }
+  .sidebar {
+    position: fixed;
+    left: 0; top: 0; bottom: 0;
+    width: 240px;
+    transform: translateX(-100%);
+    transition: transform var(--dur-med) var(--ease);
+    z-index: 100;
+    box-shadow: var(--shadow-lg);
+  }
+  .sidebar.mobile-open { transform: translateX(0); }
+  .sidebar-brand .brand-name,
+  .sidebar-link span:not(.badge-dot),
+  .sidebar-section-label { display: block; }
+  .sidebar-link { justify-content: flex-start; }
+  .sidebar-toggle { display: flex; }
+
+  .mobile-nav-scrim {
+    display: none;
+    position: fixed; inset: 0; background: rgba(0,0,0,0.5);
+    z-index: 90;
+  }
+  .mobile-nav-scrim.show { display: block; animation: fade-in 200ms var(--ease); }
+
+  .mobile-menu-btn { display: flex !important; }
+
+  .topbar { padding: 0 16px; gap: 12px; }
+  .topbar-search { display: none; }
+  .page-content { padding: 18px 16px 48px; }
+
+  .hero-banner { padding: 24px 20px; flex-direction: column; align-items: flex-start; }
+  .hero-stats { gap: 20px; }
+
+  .card-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .card-grid.card-grid-wide { grid-template-columns: 1fr; }
+  .tile { min-height: 140px; padding: 16px; }
+  .tile-title { font-size: 15.5px; }
+
+  .page-title { font-size: 24px; }
+
+  .chapter-card { padding: 14px 16px; }
+
+  .login-card { padding: 32px 22px; }
+
+  .badge-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 400px) {
+  .card-grid { grid-template-columns: 1fr 1fr; }
+  .hero-stats { flex-wrap: wrap; gap: 14px; }
+}
+
+.mobile-menu-btn { display: none; }

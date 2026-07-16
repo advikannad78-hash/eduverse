@@ -1,0 +1,31 @@
+/* ============================================================
+   StudentHub — Quiz Taking
+   ============================================================ */
+
+.quiz-question-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  opacity: 0; transform: translateY(10px);
+  animation: tile-in var(--dur-med) var(--ease) forwards;
+}
+.quiz-question-card .q-number { font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); margin-bottom: 6px; }
+.quiz-question-card .q-text { font-size: 14.5px; font-weight: 600; margin-bottom: 14px; }
+.quiz-options { display: flex; flex-direction: column; gap: 8px; }
+.quiz-option {
+  display: flex; align-items: center; gap: 10px;
+  padding: 11px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--surface-2);
+  font-size: 13px; cursor: pointer;
+  transition: all var(--dur-fast) var(--ease);
+}
+.quiz-option:hover { border-color: var(--accent); }
+.quiz-option input { accent-color: var(--accent); }
+.quiz-option.selected { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.quiz-option .opt-letter { font-family: var(--font-mono); font-weight: 700; color: var(--text-muted); width: 16px; }
+
+.quiz-option.reveal-correct { border-color: var(--success); background: rgba(95,190,158,0.12); }
+.quiz-option.reveal-wrong { border-color: var(--danger); background: rgba(224,119,122,0.12); }

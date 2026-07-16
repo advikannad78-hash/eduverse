@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EduVerse — notes, quizzes, live classes, and Olympiads for students across Bihar.">
+  <meta name="theme-color" content="#0a0b0f">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <title>Upload · EduVerse</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>(function(){try{var t=localStorage.getItem('eduverse_theme');if(t==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}})();</script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-mark">E</div>
+        <span class="brand-name">EduVerse</span>
+      </div>
+      <div class="sidebar-section-label">Menu</div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="sidebar-link" data-page="dashboard.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11 12 4l8 7"/><path d="M6 10v10h5v-6h2v6h5V10"/></svg>
+          <span>Dashboard</span>
+        </a>
+        <a href="class.html" class="sidebar-link" data-page="class.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5Z"/><path d="M3 13l9 5 9-5"/></svg>
+          <span>My Class</span>
+        </a>
+        <a href="routine.html" class="sidebar-link" data-page="routine.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5 13 13l-4.5 2.5L11 11Z"/></svg>
+          <span>My Routine</span>
+        </a>
+        <a href="live-classes.html" class="sidebar-link" data-page="live-classes.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="16" y1="3" x2="16" y2="7"/></svg>
+          <span>Live Classes</span>
+        </a>
+        <a href="support.html" class="sidebar-link" data-page="support.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 0 1 5 0c0 1.5-2.5 2-2.5 3.5"/><circle cx="12" cy="16.5" r="0.5"/></svg>
+          <span>Support</span>
+        </a>
+        <a href="upload.html" class="sidebar-link" data-page="upload.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4"/><path d="M7 9l5-5 5 5"/><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>
+          <span>Upload</span>
+        </a>
+        <a href="inbox.html" class="sidebar-link" data-page="inbox.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>
+          <span>Inbox</span>
+          <span class="badge-dot" id="inbox-badge" style="display:none;"></span>
+        </a>
+        <a href="profile.html" class="sidebar-link" data-page="profile.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+          <span>Profile</span>
+        </a>
+      </nav>
+      <div class="sidebar-section-label">System</div>
+      <nav class="sidebar-nav">
+        <a href="settings.html" class="sidebar-link" data-page="settings.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.15-1.45l2-1.55-2-3.46-2.35 1a7 7 0 0 0-2.5-1.45L13.6 2h-3.2l-.4 2.09a7 7 0 0 0-2.5 1.45l-2.35-1-2 3.46 2 1.55A7 7 0 0 0 5 12a7 7 0 0 0 .15 1.45l-2 1.6 2 3.46 2.35-1a7 7 0 0 0 2.5 1.45l.4 2.04h3.2l.4-2.04a7 7 0 0 0 2.5-1.45l2.35 1 2-3.46-2-1.6A7 7 0 0 0 19 12Z"/></svg>
+          <span>Settings</span>
+        </a>
+      </nav>
+      <div class="sidebar-footer">
+        <button class="sidebar-toggle" aria-label="Collapse sidebar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 4 7 12 15 20"/></svg>
+        </button>
+      </div>
+    </aside>
+
+    <div class="main-col">
+      <header class="topbar">
+        <button class="mobile-menu-btn icon-btn" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+        <div class="topbar-search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.4" y2="16.4"/></svg>
+          <input type="text" placeholder="Search classes, chapters, resources…" id="global-search-input">
+          <span class="kbd-hint">/</span>
+        </div>
+        <span class="topbar-spacer"></span>
+        <div class="topbar-actions">
+          <button class="icon-btn" aria-label="Toggle theme" data-theme-toggle></button>
+          <button class="icon-btn" aria-label="Notifications">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>
+            <span class="dot"></span>
+          </button>
+          <a href="settings.html" class="icon-btn" aria-label="Settings">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.15-1.45l2-1.55-2-3.46-2.35 1a7 7 0 0 0-2.5-1.45L13.6 2h-3.2l-.4 2.09a7 7 0 0 0-2.5 1.45l-2.35-1-2 3.46 2 1.55A7 7 0 0 0 5 12a7 7 0 0 0 .15 1.45l-2 1.6 2 3.46 2.35-1a7 7 0 0 0 2.5 1.45l.4 2.04h3.2l.4-2.04a7 7 0 0 0 2.5-1.45l2.35 1 2-3.46-2-1.6A7 7 0 0 0 19 12Z"/></svg>
+          </a>
+          <a href="profile.html" class="topbar-profile">
+            <span data-ghost-avatar="28"></span>
+            <span class="ghost-name mono" data-ghost-name>ghost-0000</span>
+          </a>
+        </div>
+      </header>
+
+      <main class="page-content">
+        <div class="breadcrumbs"></div>
+        <div class="page-head">
+          <div>
+            <h1 class="page-title">Upload a resource</h1>
+            <p class="page-subtitle">Choose where it goes, then attach your file.</p>
+          </div>
+        </div>
+
+        <form id="upload-form" style="max-width:640px;display:flex;flex-direction:column;gap:22px;">
+          <div class="field-group">
+            <label for="class-select">Class</label>
+            <div class="input-wrap">
+              <select id="class-select" style="width:100%;background:var(--surface-2);border:1px solid var(--border-strong);border-radius:var(--radius-sm);padding:11px 14px;font-size:13.5px;color:var(--text-primary);"></select>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="chapter-name">Chapter name</label>
+            <div class="input-wrap">
+              <input type="text" id="chapter-name" list="chapter-options" placeholder="e.g. Rational Numbers — pick an existing one or type a new chapter name" style="width:100%;background:var(--surface-2);border:1px solid var(--border-strong);border-radius:var(--radius-sm);padding:11px 14px;font-size:13.5px;color:var(--text-primary);">
+              <datalist id="chapter-options"></datalist>
+            </div>
+            <p class="text-muted" style="font-size:11.5px;margin-top:2px;">New name? It becomes a new chapter automatically once this note is uploaded.</p>
+          </div>
+
+          <div class="dropzone" id="dropzone">
+            <div class="dropzone-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4"/><path d="M7 9l5-5 5 5"/><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>
+            </div>
+            <h3>Drag & drop files here</h3>
+            <p>or click to browse — PDF, JPG, PNG up to 20MB</p>
+            <input type="file" id="file-input" hidden accept=".pdf,.jpg,.jpeg,.png">
+          </div>
+          <div id="file-list"></div>
+
+          <div class="field-group">
+            <label for="resource-title">Title</label>
+            <div class="input-wrap">
+              <input type="text" id="resource-title" placeholder="e.g. Rational Numbers — Full Chapter Summary" style="padding-right:14px;">
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label>Category</label>
+            <div class="pill-select" id="category-pills">
+              <button type="button" class="pill-option selected" data-category="notes">Notes</button>
+              <button type="button" class="pill-option" data-category="questionBank">Question Bank</button>
+              <button type="button" class="pill-option" data-category="formulaSheet">Formula Sheet</button>
+              <button type="button" class="pill-option" data-category="previousTests">Previous Tests</button>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between" style="padding:14px 16px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);">
+            <div>
+              <div style="font-size:13.5px;font-weight:600;">Upload anonymously</div>
+              <div class="text-secondary" style="font-size:12px;">Your Ghost ID will still show, but never your real identity.</div>
+            </div>
+            <div class="toggle-switch on" id="anon-toggle"></div>
+          </div>
+
+          <button type="submit" class="btn btn-primary" id="submit-upload" style="align-self:flex-start;">
+            <span class="btn-label">Upload resource</span>
+          </button>
+        </form>
+
+        <div id="upload-success" class="hidden" style="text-align:center;max-width:420px;margin:40px auto;">
+          <div class="upload-success-check">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 12 9 18 20 6"/></svg>
+          </div>
+          <h2 style="font-size:20px;margin-bottom:8px;">Upload complete</h2>
+          <p class="text-secondary" style="font-size:13.5px;margin-bottom:20px;">Your resource is queued for a quick moderation check and will appear for your class once approved. Thanks for contributing!</p>
+          <button class="btn btn-secondary" id="upload-another">Upload another</button>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/session.js"></script>
+  <script src="js/dataService.js"></script>
+  <script src="js/cards.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/upload.js"></script>
+</body>
+</html>

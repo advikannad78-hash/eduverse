@@ -1,0 +1,110 @@
+/* ============================================================
+   StudentHub — Shared Animations
+   ============================================================ */
+
+/* Page transition */
+.page-content { animation: page-fade-in 420ms var(--ease); }
+@keyframes page-fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+body.transitioning .page-content { opacity: 0; transform: translateY(-6px); transition: opacity 180ms var(--ease), transform 180ms var(--ease); }
+
+/* Fade / slide helpers */
+.fade-in { animation: fade-in var(--dur-med) var(--ease) forwards; }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+.slide-up { animation: slide-up var(--dur-med) var(--ease) forwards; }
+@keyframes slide-up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+
+/* Loading spinner (generic) */
+.loader-ring {
+  width: 22px; height: 22px;
+  border: 2.5px solid var(--border-strong);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 700ms linear infinite;
+}
+.loader-center { display: flex; align-items: center; justify-content: center; padding: 60px 0; }
+
+/* Upload dropzone */
+.dropzone {
+  border: 2px dashed var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: 48px 24px;
+  text-align: center;
+  transition: border-color var(--dur-fast) var(--ease), background var(--dur-fast) var(--ease), transform var(--dur-fast) var(--ease);
+  cursor: pointer;
+}
+.dropzone:hover, .dropzone.drag-over {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.dropzone.drag-over { transform: scale(1.01); }
+.dropzone-icon {
+  width: 54px; height: 54px; margin: 0 auto 16px;
+  border-radius: 50%;
+  background: var(--surface-2);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--accent);
+  transition: transform var(--dur-med) var(--ease-snap);
+}
+.dropzone.drag-over .dropzone-icon { transform: translateY(-6px) scale(1.06); }
+.dropzone-icon svg { width: 24px; height: 24px; }
+.dropzone h3 { font-size: 15px; margin-bottom: 4px; }
+.dropzone p { font-size: 12.5px; color: var(--text-secondary); }
+
+.upload-file-row {
+  display: flex; align-items: center; gap: 12px;
+  padding: 12px 14px;
+  background: var(--surface-2);
+  border-radius: var(--radius-sm);
+  margin-top: 10px;
+  animation: slide-up var(--dur-med) var(--ease);
+}
+.upload-file-row .file-icon { width: 32px; height: 32px; border-radius: 8px; background: var(--surface); display: flex; align-items: center; justify-content: center; color: var(--ink); flex-shrink: 0; }
+.upload-file-row .file-icon svg { width: 15px; height: 15px; }
+.upload-file-row .file-meta { flex: 1; min-width: 0; }
+.upload-file-row .file-name { font-size: 13px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.upload-file-row .file-size { font-size: 11px; color: var(--text-muted); }
+.upload-progress-track { width: 100%; height: 4px; background: var(--surface); border-radius: 4px; margin-top: 6px; overflow: hidden; }
+.upload-progress-fill { height: 100%; background: linear-gradient(90deg, var(--accent), var(--accent-dim)); border-radius: 4px; width: 0%; transition: width 120ms linear; }
+.upload-file-row .remove-file { color: var(--text-muted); flex-shrink: 0; }
+.upload-file-row .remove-file:hover { color: var(--danger); }
+.upload-file-row .remove-file svg { width: 15px; height: 15px; }
+.upload-file-row.success .file-icon { color: var(--success); }
+
+.upload-success-check {
+  width: 56px; height: 56px; border-radius: 50%;
+  background: rgba(95, 190, 158, 0.15);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--success);
+  margin: 0 auto 16px;
+  animation: pop-in 500ms var(--ease-snap);
+}
+.upload-success-check svg { width: 26px; height: 26px; }
+@keyframes pop-in { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+
+/* Toggle switch */
+.toggle-switch { position: relative; width: 42px; height: 24px; border-radius: 20px; background: var(--surface-2); border: 1px solid var(--border-strong); flex-shrink: 0; transition: background var(--dur-fast) var(--ease); }
+.toggle-switch::after {
+  content: ''; position: absolute; top: 2px; left: 2px;
+  width: 18px; height: 18px; border-radius: 50%;
+  background: var(--text-secondary);
+  transition: transform var(--dur-fast) var(--ease-snap), background var(--dur-fast) var(--ease);
+}
+.toggle-switch.on { background: var(--accent-soft); border-color: var(--accent); }
+.toggle-switch.on::after { transform: translateX(18px); background: var(--accent); }
+
+/* Category pill selector */
+.pill-select { display: flex; flex-wrap: wrap; gap: 8px; }
+.pill-option {
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 12.5px; font-weight: 600;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  transition: all var(--dur-fast) var(--ease);
+}
+.pill-option:hover { border-color: var(--border-strong); color: var(--text-primary); }
+.pill-option.selected { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }

@@ -1,0 +1,10 @@
+[
+  { "id": "class6",  "name": "Class 6",  "shortLabel": "VI",   "status": "active", "gradient": ["#7C8CFF", "#4C56C9"] },
+  { "id": "class7",  "name": "Class 7",  "shortLabel": "VII",  "status": "active", "gradient": ["#5FBE9E", "#2E7C63"] },
+  { "id": "class8",  "name": "Class 8",  "shortLabel": "VIII", "status": "active", "gradient": ["#F5B84A", "#C97A2B"] },
+  { "id": "class9",  "name": "Class 9",  "shortLabel": "IX",   "status": "active", "gradient": ["#E0777A", "#9C4245"] },
+  { "id": "class10", "name": "Class 10", "shortLabel": "X",    "status": "active", "gradient": ["#C97AE0", "#7B3F94"] },
+  { "id": "class11", "name": "Class 11", "shortLabel": "XI",   "status": "active", "gradient": ["#8FA6E0", "#425A9C"] },
+  { "id": "class12", "name": "Class 12", "shortLabel": "XII",  "status": "active", "gradient": ["#E0A85C", "#9C6A2A"] },
+  { "id": "olympiad","name": "Olympiad", "shortLabel": "OLY",  "status": "active", "gradient": ["#E8C468", "#9C7A1F"] }
+]

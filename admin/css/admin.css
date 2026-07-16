@@ -1,0 +1,185 @@
+/* ============================================================
+   StudentHub Admin Console — admin.css
+   Builds on the student site's design tokens (style.css,
+   cards.css, animations.css are loaded alongside this file).
+   ============================================================ */
+
+.admin-badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 10.5px; font-weight: 700; letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 20px;
+  background: var(--ink-soft);
+  color: var(--ink);
+}
+
+/* ---------------- Chart cards ---------------- */
+.chart-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 22px;
+}
+.chart-card-head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 16px; }
+.chart-card-head h3 { font-size: 14.5px; font-weight: 600; }
+.chart-card-head .chart-total { font-family: var(--font-display); font-size: 22px; }
+.chart-grid-2 { display: grid; grid-template-columns: 1.3fr 1fr; gap: 20px; }
+.chart-grid-full { display: grid; grid-template-columns: 1fr; gap: 20px; }
+
+.mini-bar-chart { width: 100%; height: 140px; }
+.mini-bar-chart rect { fill: var(--accent); opacity: 0.85; transition: opacity var(--dur-fast) var(--ease); }
+.mini-bar-chart rect:hover { opacity: 1; }
+.mini-bar-chart .axis-line { stroke: var(--border); stroke-width: 1; }
+.mini-bar-chart text { fill: var(--text-muted); font-family: var(--font-mono); font-size: 8px; }
+
+.bar-list { display: flex; flex-direction: column; gap: 12px; }
+.bar-list-row { display: grid; grid-template-columns: 110px 1fr 34px; align-items: center; gap: 10px; }
+.bar-list-label { font-size: 12px; color: var(--text-secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar-list-track { height: 8px; background: var(--surface-2); border-radius: 6px; overflow: hidden; }
+.bar-list-fill { height: 100%; border-radius: 6px; background: linear-gradient(90deg, var(--accent), var(--accent-dim)); }
+.bar-list-value { font-family: var(--font-mono); font-size: 11.5px; color: var(--text-muted); text-align: right; }
+
+/* ---------------- Data table ---------------- */
+.table-toolbar {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+.table-toolbar input[type="text"], .table-toolbar select {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 9px 12px;
+  font-size: 13px;
+  color: var(--text-primary);
+}
+.table-toolbar input[type="text"] { min-width: 220px; }
+.table-toolbar .spacer { flex: 1; }
+
+.data-table-wrap {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+table.data-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.data-table thead th {
+  text-align: left;
+  font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em;
+  color: var(--text-muted);
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-2);
+  white-space: nowrap;
+}
+.data-table tbody td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-secondary);
+  vertical-align: middle;
+}
+.data-table tbody tr:last-child td { border-bottom: none; }
+.data-table tbody tr:hover { background: var(--surface-hover); }
+.data-table .cell-primary { color: var(--text-primary); font-weight: 600; }
+.data-table .cell-user { display: flex; align-items: center; gap: 8px; font-family: var(--font-mono); font-size: 12.5px; }
+.data-table .row-actions { display: flex; gap: 6px; justify-content: flex-end; }
+.data-table .row-actions .icon-btn { width: 30px; height: 30px; }
+.data-table .row-actions .icon-btn svg { width: 14px; height: 14px; }
+
+/* ---------------- Status pills ---------------- */
+.status-pill {
+  display: inline-flex; align-items: center; gap: 5px;
+  font-size: 11px; font-weight: 600;
+  padding: 3px 10px; border-radius: 20px;
+}
+.status-pill.pending { background: rgba(245, 184, 74, 0.14); color: var(--accent); }
+.status-pill.approved { background: rgba(95, 190, 158, 0.14); color: var(--success); }
+.status-pill.rejected { background: rgba(224, 119, 122, 0.14); color: var(--danger); }
+.status-pill.active { background: rgba(95, 190, 158, 0.14); color: var(--success); }
+.status-pill.banned { background: rgba(224, 119, 122, 0.14); color: var(--danger); }
+.status-pill.admin { background: var(--ink-soft); color: var(--ink); }
+.status-pill.semi_admin { background: var(--accent-soft); color: var(--accent); }
+.status-pill.student { background: var(--surface-2); color: var(--text-secondary); }
+
+/* ---------------- Empty / loading ---------------- */
+.table-loading-row td { padding: 32px 16px; text-align: center; color: var(--text-muted); }
+
+/* ---------------- Content management tabs ---------------- */
+.content-tabs { display: flex; gap: 4px; margin-bottom: 22px; border-bottom: 1px solid var(--border); }
+.content-tab {
+  padding: 11px 16px; font-size: 13.5px; font-weight: 600; color: var(--text-secondary);
+  border-bottom: 2px solid transparent;
+}
+.content-tab.active { color: var(--accent); border-color: var(--accent); }
+
+/* ---------------- Inline add-form row ---------------- */
+.inline-form {
+  display: flex; gap: 10px; flex-wrap: wrap; align-items: center;
+  background: var(--surface);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  margin-bottom: 18px;
+}
+.inline-form input, .inline-form select {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+  font-size: 12.5px;
+  color: var(--text-primary);
+}
+
+/* ---------------- Modal ---------------- */
+.modal-scrim {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.6);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 150; opacity: 0; pointer-events: none;
+  transition: opacity var(--dur-fast) var(--ease);
+}
+.modal-scrim.show { opacity: 1; pointer-events: auto; }
+.modal-box {
+  background: var(--surface-2);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: 26px;
+  width: 100%; max-width: 420px;
+  transform: translateY(14px);
+  transition: transform var(--dur-fast) var(--ease);
+}
+.modal-scrim.show .modal-box { transform: translateY(0); }
+.modal-box h3 { font-size: 17px; margin-bottom: 6px; }
+.modal-box p { font-size: 13px; color: var(--text-secondary); margin-bottom: 18px; }
+.modal-actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 20px; }
+
+/* ---------------- Login gate reuse ---------------- */
+.admin-login-tag {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 11px; color: var(--text-muted); margin-top: 10px; justify-content: center; width: 100%;
+}
+
+/* ---------------- Quizzes (Content -> Quizzes) ---------------- */
+.grid-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.grid-2col input {
+  background: var(--surface-2); border: 1px solid var(--border-strong); border-radius: var(--radius-sm);
+  padding: 9px 12px; font-size: 13px; color: var(--text-primary);
+}
+.quiz-card {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 14px 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+.quiz-card .quiz-card-title { font-size: 13.5px; font-weight: 600; }
+.quiz-card .quiz-card-meta { font-size: 12px; color: var(--text-secondary); margin-top: 2px; }
+.question-row {
+  display: flex; align-items: flex-start; justify-content: space-between; gap: 12px;
+  padding: 12px 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+.question-row .question-text { font-size: 13px; font-weight: 600; margin-bottom: 6px; }
+.question-row .question-options { font-size: 12px; color: var(--text-secondary); line-height: 1.6; }
+.question-row .question-options b { color: var(--success); }

@@ -1,0 +1,58 @@
+/* ============================================================
+   StudentHub — Dashboard Specific
+   ============================================================ */
+
+.hero-banner {
+  position: relative;
+  border-radius: var(--radius-lg);
+  padding: 32px 36px;
+  margin-bottom: 32px;
+  background:
+    radial-gradient(600px 200px at 15% 20%, rgba(245, 184, 74, 0.12), transparent 60%),
+    radial-gradient(500px 200px at 85% 80%, rgba(124, 140, 255, 0.1), transparent 60%),
+    var(--surface);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.hero-banner h1 { font-size: 27px; margin-bottom: 6px; }
+.hero-banner p { color: var(--text-secondary); font-size: 14px; max-width: 480px; }
+.hero-stats { display: flex; gap: 28px; }
+.hero-stat .stat-value { font-family: var(--font-display); font-size: 24px; }
+.hero-stat .stat-label { font-size: 11.5px; color: var(--text-secondary); }
+
+.section-heading {
+  display: flex; align-items: baseline; justify-content: space-between;
+  margin-bottom: 16px;
+}
+.section-heading h2 { font-size: 18px; }
+.section-heading .see-all { font-size: 12.5px; color: var(--text-secondary); }
+.section-heading .see-all:hover { color: var(--accent); }
+
+.coming-soon-tag {
+  display: inline-flex; align-items: center; gap: 5px;
+  font-size: 10.5px; font-weight: 700; letter-spacing: 0.04em;
+  padding: 3px 8px;
+  border-radius: 20px;
+  background: var(--surface-2);
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+.active-tag {
+  display: inline-flex; align-items: center; gap: 5px;
+  font-size: 10.5px; font-weight: 700; letter-spacing: 0.04em;
+  padding: 3px 8px;
+  border-radius: 20px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  text-transform: uppercase;
+}
+.active-tag .pulse-dot {
+  width: 5px; height: 5px; border-radius: 50%; background: var(--accent);
+  animation: pulse-dot 1.6s ease-in-out infinite;
+}
+@keyframes pulse-dot { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }

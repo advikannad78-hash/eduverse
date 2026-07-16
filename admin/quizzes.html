@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EduVerse — notes, quizzes, live classes, and Olympiads for students across Bihar.">
+  <meta name="theme-color" content="#0a0b0f">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
+  <title>Quizzes · Admin Console</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/cards.css">
+  <link rel="stylesheet" href="/css/dashboard.css">
+  <link rel="stylesheet" href="/css/animations.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <link rel="stylesheet" href="css/admin.css">
+  <script>(function(){try{var t=localStorage.getItem('eduverse_theme');if(t==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}})();</script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-mark">E</div>
+        <span class="brand-name">Admin Console</span>
+      </div>
+
+      <div class="sidebar-section-label">Manage</div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="sidebar-link" data-page="dashboard.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg>
+          <span>Dashboard</span>
+        </a>
+        <a href="users.html" class="sidebar-link" data-page="users.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M15.5 5a3.5 3.5 0 0 1 0 6.8"/><path d="M18 14c2.2.5 3.5 2.2 3.5 5.5"/></svg>
+          <span>Users</span>
+        </a>
+        <a href="resources.html" class="sidebar-link" data-page="resources.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7Z"/><path d="M14 3v4h4"/><path d="M9.5 13h5"/><path d="M9.5 16.5h5"/></svg>
+          <span>Resources</span>
+          <span class="badge-dot" id="pending-dot" style="display:none;"></span>
+        </a>
+        <a href="content.html" class="sidebar-link" data-page="content.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5Z"/><path d="M3 13l9 5 9-5"/></svg>
+          <span>Content</span>
+        </a>
+        <a href="quizzes.html" class="sidebar-link" data-page="quizzes.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M9 14.5 7 21l5-2.5L17 21l-2-6.5"/></svg>
+          <span>Quizzes</span>
+        </a>
+        <a href="live-classes.html" class="sidebar-link" data-page="live-classes.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="16" y1="3" x2="16" y2="7"/></svg>
+          <span>Live Classes</span>
+        </a>
+        <a href="support.html" class="sidebar-link" data-page="support.html" data-admin-only>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 0 1 5 0c0 1.5-2.5 2-2.5 3.5"/><circle cx="12" cy="16.5" r="0.5"/></svg>
+          <span>Support</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-section-label">System</div>
+      <nav class="sidebar-nav">
+        <a href="settings.html" class="sidebar-link" data-page="settings.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.15-1.45l2-1.55-2-3.46-2.35 1a7 7 0 0 0-2.5-1.45L13.6 2h-3.2l-.4 2.09a7 7 0 0 0-2.5 1.45l-2.35-1-2 3.46 2 1.55A7 7 0 0 0 5 12a7 7 0 0 0 .15 1.45l-2 1.6 2 3.46 2.35-1a7 7 0 0 0 2.5 1.45l.4 2.04h3.2l.4-2.04a7 7 0 0 0 2.5-1.45l2.35 1 2-3.46-2-1.6A7 7 0 0 0 19 12Z"/></svg>
+          <span>Settings</span>
+        </a>
+        <a href="/dashboard.html" class="sidebar-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h3"/><polyline points="15 16 20 12 15 8"/><line x1="20" y1="12" x2="9" y2="12"/></svg>
+          <span>Back to site</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button class="sidebar-toggle" aria-label="Collapse sidebar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 4 7 12 15 20"/></svg>
+        </button>
+      </div>
+    </aside>
+
+    <div class="main-col">
+      <header class="topbar">
+        <button class="mobile-menu-btn icon-btn" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+        <span class="admin-badge">
+          <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.2 7.7 8 9 4.8-1.3 8-4.5 8-9V6Z"/></svg>
+          Admin
+        </span>
+        <span class="topbar-spacer"></span>
+        <div class="topbar-actions">
+          <button class="icon-btn" aria-label="Toggle theme" data-theme-toggle></button>
+          <span data-ghost-avatar="28"></span>
+          <span class="ghost-name mono" data-ghost-name style="margin-right:6px;">admin</span>
+          <button class="icon-btn" aria-label="Log out" onclick="logoutAdmin()">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h3"/><polyline points="15 16 20 12 15 8"/><line x1="20" y1="12" x2="9" y2="12"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="page-content">
+        <div class="page-head">
+          <div>
+            <h1 class="page-title">Quizzes</h1>
+            <p class="page-subtitle">Add quizzes per chapter — students take them from the chapter page.</p>
+          </div>
+        </div>
+
+        <div class="inline-form" style="margin-bottom:20px;">
+          <select id="filter-class"></select>
+          <select id="filter-chapter"></select>
+        </div>
+
+        <form class="inline-form" id="form-add-quiz">
+          <input type="text" placeholder="Quiz title (e.g. Chapter 1 Quick Test)" id="quiz-title-input" required style="width:280px;">
+          <button type="submit" class="btn btn-primary btn-sm">Create quiz</button>
+        </form>
+
+        <div class="flex-col gap-12 mt-16" id="quiz-list"></div>
+
+        <!-- Question editor for the currently expanded quiz -->
+        <div id="question-editor" class="hidden mt-24" style="max-width:640px;">
+          <div class="section-heading"><h2 id="editor-quiz-title">Questions</h2></div>
+          <div class="flex-col gap-8" id="question-list"></div>
+
+          <form id="form-add-question" class="stat-block mt-16" style="display:flex;flex-direction:column;gap:10px;">
+            <input type="text" placeholder="Question" id="q-text" required style="background:var(--surface-2);border:1px solid var(--border-strong);border-radius:var(--radius-sm);padding:9px 12px;font-size:13px;color:var(--text-primary);">
+            <div class="grid-2col">
+              <input type="text" placeholder="Option A" id="q-a" required>
+              <input type="text" placeholder="Option B" id="q-b" required>
+              <input type="text" placeholder="Option C" id="q-c" required>
+              <input type="text" placeholder="Option D" id="q-d" required>
+            </div>
+            <div class="flex items-center gap-12">
+              <span class="text-secondary" style="font-size:12.5px;">Correct answer:</span>
+              <select id="q-correct" style="width:80px;">
+                <option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option>
+              </select>
+              <button type="submit" class="btn btn-primary btn-sm">Add question</button>
+            </div>
+          </form>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="/js/app.js"></script>
+  <script src="/js/theme.js"></script>
+  <script src="js/adminApi.js"></script>
+  <script src="js/adminSession.js"></script>
+  <script src="js/adminNav.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/quizzes.js"></script>
+</body>
+</html>
